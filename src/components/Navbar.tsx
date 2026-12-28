@@ -1,6 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
-import cvPdf from '../assets/pdf/CV Leonardo Kinich - Desarrollo Web.pdf?url';
 import { CvModal } from './CvModal'; 
 
 type NavItem =
